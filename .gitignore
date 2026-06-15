@@ -1,0 +1,9 @@
+# Binaries and builds
+bin/
+build/
+
+# IDE and environment files
+.env
+.idea/
+.vscode/
+*.local
